@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Reservasi — Lore Coffee Space</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="images.css" />
+  <style>
+    .export-btn {
+      padding: .55rem 1.2rem; background: var(--moss); color: var(--cream);
+      border: none; border-radius: 6px;
+      font-size: .78rem; letter-spacing: 1px; text-transform: uppercase;
+      font-weight: 700; cursor: pointer; font-family: 'Lato', sans-serif;
+      transition: background .25s;
+    }
+    .export-btn:hover { background: var(--espresso); }
+    .clear-btn {
+      padding: .55rem 1.2rem; background: transparent; color: #B43C28;
+      border: 1.5px solid #B43C28; border-radius: 6px;
+      font-size: .78rem; letter-spacing: 1px; text-transform: uppercase;
+      font-weight: 700; cursor: pointer; font-family: 'Lato', sans-serif;
+      transition: all .25s;
+    }
+    .clear-btn:hover { background: #B43C28; color: #fff; }
+    .stats-row {
+      display: grid; grid-template-columns: repeat(4,1fr); gap:1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    .stat-card {
+      background: var(--white); border-radius: 10px;
+      padding: 1.4rem; box-shadow: 0 2px 12px var(--shadow);
+      text-align: center;
+    }
+    .stat-card .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem; color: var(--brown); font-weight: 700;
+    }
+    .stat-card .stat-lbl {
+      font-size: .72rem; color: var(--muted);
+      text-transform: uppercase; letter-spacing: 1px; margin-top: .3rem;
+    }
+    @media(max-width:768px){ .stats-row{grid-template-columns:repeat(2,1fr);} }
+    @media(max-width:480px){ .stats-row{grid-template-columns:1fr;} }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-brand">Lore<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="gallery.html">Galeri</a></li>
+    <li><a href="about.html">Tentang</a></li>
+    <li><a href="reservation.html">Reservasi</a></li>
+    <li><a href="data-reservasi.html">Data</a></li>
+  </ul>
+  <button class="nav-toggle"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Data Reservasi</div>
+    <h1>Data <em style="font-style:italic;color:var(--warm)">Reservasi</em></h1>
+    <p>Semua data tersimpan di browser lokal. Data dikelola oleh tim Lore.</p>
+  </div>
+</div>
+
+<section class="table-section">
+  <div class="container">
+
+    <!-- Stats -->
+    <div class="stats-row reveal" id="statsRow">
+      <div class="stat-card">
+        <div class="stat-num" id="statTotal">—</div>
+        <div class="stat-lbl">Total Reservasi</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="statConfirmed">—</div>
+        <div class="stat-lbl">Dikonfirmasi</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="statPending">—</div>
+        <div class="stat-lbl">Menunggu</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num" id="statGuests">—</div>
+        <div class="stat-lbl">Total Tamu</div>
+      </div>
+    </div>
+
+    <!-- Table -->
+    <div class="data-table-wrapper reveal">
+      <div class="table-toolbar">
+        <div>
+          <h3 style="font-family:'Playfair Display',serif;color:var(--espresso);font-size:1.15rem;">
+            Daftar Reservasi
+          </h3>
+          <p style="font-size:.78rem;color:var(--muted);margin-top:.2rem;" id="rowCount">Memuat data...</p>
+        </div>
+        <div style="display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;">
+          <div class="table-search">
+            <input type="text" id="tableSearch" placeholder="🔍 Cari nama, email, zona..." />
+          </div>
+          <button class="export-btn" id="exportBtn">⬇ Export CSV</button>
+          <button class="clear-btn" id="clearBtn">🗑 Hapus Semua</button>
+        </div>
+      </div>
+
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Nama</th>
+              <th>Email</th>
+              <th>Telepon</th>
+              <th>Tanggal</th>
+              <th>Waktu &amp; Tamu</th>
+              <th>Status</th>
+              <th>Zona</th>
+            </tr>
+          </thead>
+          <tbody id="reservationTableBody">
+            <tr><td colspan="8" class="table-empty">Memuat data...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- CTA add -->
+    <div style="text-align:center;margin-top:2.5rem;" class="reveal">
+      <p style="color:var(--muted);font-size:.9rem;margin-bottom:1.2rem;">Belum ada reservasi? Tambahkan sekarang!</p>
+      <a href="reservation.html" class="btn btn-primary">+ Buat Reservasi Baru</a>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Lore<span>.</span></p>
+        <p class="footer-desc">Semi-outdoor coffee space di Trenggalek.</p>
+      </div>
+      <div class="footer-col"><h4>Navigasi</h4><ul>
+        <li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Galeri</a></li><li><a href="about.html">Tentang</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Layanan</h4><ul>
+        <li><a href="reservation.html">Reservasi</a></li>
+        <li><a href="#">Coffee Class</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Kontak</h4><ul>
+        <li><a href="#">📍 Trenggalek, Jawa Timur</a></li>
+        <li><a href="#">🕐 08.00 – 22.00</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Lore Coffee Space.</p>
+      <div class="social-links"><a>📸</a><a>🎵</a><a>💬</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  // Stats update
+  (function updateStats() {
+    const data = JSON.parse(localStorage.getItem('lore_reservations') || '[]');
+    document.getElementById('statTotal').textContent     = data.length;
+    document.getElementById('statConfirmed').textContent = data.filter(r => r.status === 'confirmed').length;
+    document.getElementById('statPending').textContent   = data.filter(r => r.status === 'pending').length;
+    const guests = data.reduce((s, r) => s + parseInt(r.guests || 1), 0);
+    document.getElementById('statGuests').textContent    = guests;
+  })();
+
+  // Export CSV
+  document.getElementById('exportBtn').addEventListener('click', () => {
+    const data = JSON.parse(localStorage.getItem('lore_reservations') || '[]');
+    if (!data.length) { alert('Tidak ada data untuk diekspor.'); return; }
+    const headers = ['No','Nama','Email','Telepon','Tanggal','Waktu','Tamu','Zona','Status'];
+    const rows = data.map((r,i) => [
+      i+1, r.name, r.email, r.phone||'-', r.date, r.time, r.guests, r.zone||'-', r.status
+    ]);
+    const csv = [headers, ...rows].map(r => r.join(',')).join('\n');
+    const a = document.createElement('a');
+    a.href = 'data:text/csv;charset=utf-8,' + encodeURIComponent(csv);
+    a.download = 'reservasi-lore-coffee.csv';
+    a.click();
+  });
+</script>
+<script src="images.js"></script>
+</body>
+</html>

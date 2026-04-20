@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeri — Lore Coffee Space</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="images.css" />
+  <style>
+    .g-item-inner {
+      background: var(--linen);
+      overflow: hidden;
+    }
+    /* Color-coded zones */
+    .g-item:nth-child(odd) .g-item-inner  { background: linear-gradient(135deg,#d6c9a8,#c4b08a); }
+    .g-item:nth-child(even) .g-item-inner { background: linear-gradient(135deg,#b5c9a5,#8aad7b); }
+    .g-item:nth-child(3n) .g-item-inner   { background: linear-gradient(135deg,#c4a47c,#8b5e3c); }
+    .g-item:nth-child(5n) .g-item-inner   { background: linear-gradient(135deg,#6b7d52,#4a6741); }
+    .g-item:nth-child(7n) .g-item-inner   { background: linear-gradient(135deg,#3b1f0c,#6b3d1e); }
+    .caption { text-align:center; padding:1rem 0; color:var(--muted); font-size:.8rem; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-brand">Lore<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="gallery.html">Galeri</a></li>
+    <li><a href="about.html">Tentang</a></li>
+    <li><a href="reservation.html">Reservasi</a></li>
+    <li><a href="data-reservasi.html">Data</a></li>
+  </ul>
+  <button class="nav-toggle"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Galeri</div>
+    <h1>Galeri <em style="font-style:italic;color:var(--warm)">Ruang</em></h1>
+    <p>Indoor hangat, outdoor sejuk — klik foto untuk memperbesar.</p>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+
+    <!-- Zone labels -->
+    <div style="display:flex;gap:1rem;margin-bottom:2rem;flex-wrap:wrap;">
+      <span style="background:var(--moss);color:var(--cream);padding:.3rem .9rem;border-radius:99px;font-size:.75rem;letter-spacing:1px;font-weight:700;">🌿 Outdoor Zone</span>
+      <span style="background:var(--bark);color:var(--cream);padding:.3rem .9rem;border-radius:99px;font-size:.75rem;letter-spacing:1px;font-weight:700;">🏠 Indoor Zone</span>
+      <span style="background:var(--warm);color:var(--espresso);padding:.3rem .9rem;border-radius:99px;font-size:.75rem;letter-spacing:1px;font-weight:700;">☕ Bar & Brewing</span>
+    </div>
+
+    <div class="gallery-mosaic reveal">
+
+      <div class="g-item tall">
+        <div class="g-item-inner" data-emoji="🌿" data-label="Outdoor Seating">🌿</div>
+      </div>
+      <div class="g-item">
+        <div class="g-item-inner" data-emoji="☕" data-label="Brewing Bar">☕</div>
+      </div>
+      <div class="g-item">
+        <div class="g-item-inner" data-emoji="🪴" data-label="Green Corner">🪴</div>
+      </div>
+      <div class="g-item wide">
+        <div class="g-item-inner" data-emoji="🌬️" data-label="Outdoor Airflow Zone">🌬️</div>
+      </div>
+      <div class="g-item">
+        <div class="g-item-inner" data-emoji="💡" data-label="Indoor Warm Lighting">💡</div>
+      </div>
+      <div class="g-item">
+        <div class="g-item-inner" data-emoji="🫘" data-label="Bean Wall Display">🫘</div>
+      </div>
+      <div class="g-item">
+        <div class="g-item-inner" data-emoji="🪑" data-label="Cozy Indoor Nook">🪑</div>
+      </div>
+      <div class="g-item tall">
+        <div class="g-item-inner" data-emoji="🌳" data-label="Shade Tree Garden">🌳</div>
+      </div>
+      <div class="g-item">
+        <div class="g-item-inner" data-emoji="🎵" data-label="Live Music Stage">🎵</div>
+      </div>
+      <div class="g-item">
+        <div class="g-item-inner" data-emoji="📚" data-label="Book Corner">📚</div>
+      </div>
+      <div class="g-item wide">
+        <div class="g-item-inner" data-emoji="🌅" data-label="Sunset Outdoor View">🌅</div>
+      </div>
+
+    </div>
+
+    <p class="caption reveal">Klik pada foto untuk melihat lebih detail · Semua ruang tersedia untuk reservasi grup</p>
+
+    <!-- Zone Detail Cards -->
+    <div style="margin-top:4rem;">
+      <p class="section-label reveal">Detail Ruang</p>
+      <h2 class="section-title reveal">Pilih Zona <em>Favoritmu</em></h2>
+      <br/>
+      <div class="zone-callout reveal">
+        <div class="zone-panel outdoor">
+          <span class="zone-tag">🌿 Outdoor Zone</span>
+          <h3>Semilir &amp; Alami</h3>
+          <p>
+            Zona outdoor Lore dirancang dengan studi orientasi angin — atap anyaman bambu &amp; krey pohon
+            menciptakan natural cooling effect. Bahkan di siang hari, area ini terasa sejuk tanpa AC.
+            Cocok untuk nongkrong santai, foto-foto, atau meeting informal.
+          </p>
+          <br/>
+          <p><strong>Kapasitas:</strong> 40 kursi · <strong>Pet-friendly:</strong> ✓</p>
+        </div>
+        <div class="zone-panel indoor">
+          <span class="zone-tag">🏠 Indoor Zone</span>
+          <h3>Hangat &amp; Fokus</h3>
+          <p>
+            Dekorasi kayu jati daur ulang, pencahayaan Edison warm-white, dan koneksi WiFi fiber
+            membuat zona indoor sempurna untuk work-from-cafe, belajar, atau date yang lebih privat.
+          </p>
+          <br/>
+          <p><strong>Kapasitas:</strong> 30 kursi · <strong>Stop-kontak:</strong> Setiap meja · <strong>WiFi:</strong> 100 Mbps</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Lore<span>.</span></p>
+        <p class="footer-desc">Semi-outdoor coffee space di Trenggalek.</p>
+      </div>
+      <div class="footer-col"><h4>Navigasi</h4><ul>
+        <li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Galeri</a></li><li><a href="about.html">Tentang</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Layanan</h4><ul>
+        <li><a href="reservation.html">Reservasi</a></li>
+        <li><a href="#">Coffee Class</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Kontak</h4><ul>
+        <li><a href="#">📍 Trenggalek, Jawa Timur</a></li>
+        <li><a href="#">🕐 08.00 – 22.00</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Lore Coffee Space.</p>
+      <div class="social-links"><a>📸</a><a>🎵</a><a>💬</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="images.js"></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reservasi — Lore Coffee Space</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="images.css" />
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-brand">Lore<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="gallery.html">Galeri</a></li>
+    <li><a href="about.html">Tentang</a></li>
+    <li><a href="reservation.html">Reservasi</a></li>
+    <li><a href="data-reservasi.html">Data</a></li>
+  </ul>
+  <button class="nav-toggle"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Reservasi</div>
+    <h1>Buat <em style="font-style:italic;color:var(--warm)">Reservasi</em></h1>
+    <p>Pastikan tempat duduk favoritmu sudah siap saat kamu tiba.</p>
+  </div>
+</div>
+
+<section class="form-section">
+  <div class="container">
+    <div class="grid-2" style="gap:4rem;align-items:start;">
+
+      <!-- FORM -->
+      <div class="reveal">
+        <div class="form-wrapper">
+          <div style="margin-bottom:2rem;">
+            <h2 style="font-family:'Playfair Display',serif;color:var(--espresso);font-size:1.6rem;margin-bottom:.4rem;">Form Reservasi</h2>
+            <p style="color:var(--muted);font-size:.88rem;">Semua field bertanda * wajib diisi. Konfirmasi akan dikirim via email.</p>
+          </div>
+
+          <form id="reservationForm" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Nama Lengkap *</label>
+                <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">No. Telepon</label>
+                <input type="tel" id="phone" name="phone" placeholder="08xxxxxxxxxx" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Alamat Email *</label>
+              <input type="email" id="email" name="email" placeholder="nama@email.com" required />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Tanggal Kunjungan *</label>
+                <input type="date" id="date" name="date" required />
+              </div>
+              <div class="form-group">
+                <label for="time">Waktu *</label>
+                <select id="time" name="time" required>
+                  <option value="">Pilih jam</option>
+                  <option>08:00</option><option>09:00</option>
+                  <option>10:00</option><option>11:00</option>
+                  <option>12:00</option><option>13:00</option>
+                  <option>14:00</option><option>15:00</option>
+                  <option>16:00</option><option>17:00</option>
+                  <option>18:00</option><option>19:00</option>
+                  <option>20:00</option><option>21:00</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="guests">Jumlah Tamu *</label>
+                <select id="guests" name="guests" required>
+                  <option value="">Pilih jumlah</option>
+                  <option value="1">1 orang</option>
+                  <option value="2">2 orang</option>
+                  <option value="3">3 orang</option>
+                  <option value="4">4 orang</option>
+                  <option value="5">5 orang</option>
+                  <option value="6">6 orang</option>
+                  <option value="7+">7+ orang (hubungi kami)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="zone">Pilihan Zona</label>
+                <select id="zone" name="zone">
+                  <option value="Bebas">Bebas / Surprise Me</option>
+                  <option value="Outdoor">🌿 Outdoor — Sejuk &amp; Alami</option>
+                  <option value="Indoor">🏠 Indoor — Hangat &amp; Tenang</option>
+                  <option value="Semi-Outdoor">🌤️ Semi-Outdoor</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="notes">Catatan Tambahan</label>
+              <textarea id="notes" name="notes" rows="3" placeholder="Contoh: anniversary, minta dekorasi khusus, alergi makanan, dll."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">✓ Buat Reservasi</button>
+
+          </form>
+        </div>
+      </div>
+
+      <!-- INFO SIDEBAR -->
+      <div class="reveal">
+        <p class="section-label">Informasi</p>
+        <h2 class="section-title" style="font-size:1.8rem;">Sebelum <em>Reservasi</em></h2>
+
+        <div style="margin-top:1.5rem;">
+          <div style="background:var(--white);border-radius:12px;padding:1.5rem;margin-bottom:1rem;box-shadow:0 2px 12px var(--shadow);">
+            <h4 style="font-family:'Playfair Display',serif;color:var(--espresso);margin-bottom:.6rem;">🕐 Jam Operasional</h4>
+            <p style="font-size:.88rem;color:var(--muted);">Setiap hari: <strong style="color:var(--brown)">08.00 – 22.00 WIB</strong></p>
+          </div>
+          <div style="background:var(--white);border-radius:12px;padding:1.5rem;margin-bottom:1rem;box-shadow:0 2px 12px var(--shadow);">
+            <h4 style="font-family:'Playfair Display',serif;color:var(--espresso);margin-bottom:.6rem;">🌿 Zona yang Tersedia</h4>
+            <ul style="font-size:.88rem;color:var(--muted);list-style:none;line-height:2;">
+              <li>🌿 <strong>Outdoor</strong> — 40 kursi, pet-friendly</li>
+              <li>🏠 <strong>Indoor</strong> — 30 kursi, AC + WiFi</li>
+              <li>🌤️ <strong>Semi-Outdoor</strong> — 20 kursi, natural airflow</li>
+            </ul>
+          </div>
+          <div style="background:var(--white);border-radius:12px;padding:1.5rem;margin-bottom:1rem;box-shadow:0 2px 12px var(--shadow);">
+            <h4 style="font-family:'Playfair Display',serif;color:var(--espresso);margin-bottom:.6rem;">📌 Kebijakan</h4>
+            <ul style="font-size:.85rem;color:var(--muted);line-height:1.9;padding-left:1rem;">
+              <li>Reservasi berlaku 15 menit setelah waktu yang ditentukan</li>
+              <li>Untuk grup 7+, hubungi kami langsung via WhatsApp</li>
+              <li>Minimum order untuk reservasi meja khusus: Rp 50.000/orang</li>
+            </ul>
+          </div>
+          <div style="background:var(--linen);border-radius:12px;padding:1.5rem;border-left:4px solid var(--warm);">
+            <h4 style="font-family:'Playfair Display',serif;color:var(--espresso);margin-bottom:.5rem;">💬 Ada Pertanyaan?</h4>
+            <p style="font-size:.85rem;color:var(--muted);">Hubungi kami di WhatsApp: <strong>+62 812 3456 789</strong></p>
+            <p style="font-size:.85rem;color:var(--muted);margin-top:.3rem;">Email: <strong>hello@lorecoffee.id</strong></p>
+          </div>
+        </div>
+
+        <div style="margin-top:2rem;">
+          <a href="data-reservasi.html" class="btn btn-primary" style="font-size:.82rem;">
+            📋 Lihat Data Reservasi
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Lore<span>.</span></p>
+        <p class="footer-desc">Semi-outdoor coffee space di Trenggalek.</p>
+      </div>
+      <div class="footer-col"><h4>Navigasi</h4><ul>
+        <li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Galeri</a></li><li><a href="about.html">Tentang</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Layanan</h4><ul>
+        <li><a href="reservation.html">Reservasi</a></li>
+        <li><a href="#">Coffee Class</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Kontak</h4><ul>
+        <li><a href="#">📍 Trenggalek, Jawa Timur</a></li>
+        <li><a href="#">🕐 08.00 – 22.00</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Lore Coffee Space.</p>
+      <div class="social-links"><a>📸</a><a>🎵</a><a>💬</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  // Set min date to today
+  const dateInput = document.getElementById('date');
+  if (dateInput) {
+    const today = new Date().toISOString().split('T')[0];
+    dateInput.min = today;
+  }
+</script>
+<script src="images.js"></script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+/* ===== LORE COFFEE SPACE — images.css ===== */
+/* Styles for real images replacing emoji placeholders */
+
+/* ── Menu Card Images ── */
+.menu-card-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background: var(--linen);
+  display: block;
+  overflow: hidden;
+  position: relative;
+}
+.menu-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+.menu-card:hover .menu-card-img img {
+  transform: scale(1.07);
+}
+.menu-card-img .img-fallback {
+  width: 100%; height: 100%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 3rem;
+  background: var(--linen);
+}
+
+/* ── Gallery Item Images ── */
+.g-item-inner {
+  width: 100%; height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+.g-item-inner img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+.g-item:hover .g-item-inner img {
+  transform: scale(1.06);
+}
+
+/* ── Feature Strip Icons ── */
+.feature-icon {
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  background: rgba(245,239,224,.1);
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.feature-icon img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  filter: brightness(0.9) saturate(0.85);
+}
+.feature-icon .icon-emoji {
+  font-size: 1.4rem;
+}
+
+/* ── Team Avatars ── */
+.team-avatar {
+  width: 90px; height: 90px;
+  border-radius: 50%;
+  background: var(--linen);
+  margin: 0 auto 1rem;
+  overflow: hidden;
+  border: 3px solid var(--linen);
+  box-shadow: 0 4px 16px var(--shadow);
+}
+.team-avatar img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ── Value Icons ── */
+.value-icon {
+  width: 56px; height: 56px;
+  flex-shrink: 0;
+  background: var(--linen);
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+.value-icon img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  opacity: 0.85;
+}
+
+/* ── Hero Badges ── */
+.badge-icon img {
+  width: 22px; height: 22px;
+  object-fit: cover;
+  border-radius: 50%;
+  vertical-align: middle;
+}
+
+/* ── Zone Panels Background Images ── */
+.zone-panel.outdoor {
+  background-image: linear-gradient(135deg, rgba(74,103,65,0.88), rgba(45,82,40,0.92));
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: multiply;
+}
+.zone-panel.indoor {
+  background-image: linear-gradient(135deg, rgba(237,224,200,0.9), rgba(237,224,200,0.97));
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: lighten;
+}
+
+/* ── Hero Background with real image ── */
+.hero-bg-img {
+  position: absolute; inset: 0;
+  z-index: 0;
+}
+.hero-bg-img img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  opacity: 0.18;
+  filter: saturate(0.6);
+}
+
+/* ── Page Hero Background ── */
+.page-hero {
+  position: relative;
+  overflow: hidden;
+}
+.page-hero-bg-img {
+  position: absolute; inset: 0;
+  z-index: 0;
+}
+.page-hero-bg-img img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  opacity: 0.12;
+  filter: saturate(0.5);
+}
+.page-hero-content { position: relative; z-index: 1; }
+
+/* ── Social Icons ── */
+.social-links a img {
+  width: 18px; height: 18px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+  opacity: 0.7;
+  transition: opacity 0.25s;
+}
+.social-links a:hover img { opacity: 1; }
+
+/* ── Image lazy load fade-in ── */
+.img-loading {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.img-loaded {
+  opacity: 1;
+}
+
+/* ── About page stat icons ── */
+.stat-icon-img {
+  width: 40px; height: 40px;
+  object-fit: contain;
+  margin-bottom: .5rem;
+  opacity: 0.75;
+}
+
+/* ── Location / Map placeholder image ── */
+.map-placeholder-img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+  opacity: 0.7;
+  filter: saturate(0.7) sepia(0.2);
+}
+
+/* ── Lightbox image display ── */
+#lightbox .lb-image-wrap {
+  width: 80vw; max-width: 700px;
+  height: 60vh;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,.6);
+}
+#lightbox .lb-image-wrap img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  #lightbox .lb-image-wrap {
+    width: 95vw; height: 50vh;
+  }
+}

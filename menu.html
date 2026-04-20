@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Lore Coffee Space</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="images.css" />
+  <style>
+    .menu-tabs {
+      display: flex; gap: .8rem; flex-wrap: wrap;
+      margin-bottom: 2.5rem;
+    }
+    .menu-tab {
+      padding: .55rem 1.4rem; border-radius: 99px; cursor: pointer;
+      font-size: .78rem; letter-spacing: 1.5px; text-transform: uppercase;
+      font-weight: 700; font-family: 'Lato', sans-serif;
+      border: 2px solid var(--linen); background: transparent;
+      color: var(--bark); transition: all .25s;
+    }
+    .menu-tab.active, .menu-tab:hover {
+      background: var(--espresso); color: var(--cream); border-color: var(--espresso);
+    }
+    .menu-grid {
+      display: grid; grid-template-columns: repeat(3,1fr); gap: 1.8rem;
+    }
+    @media(max-width:992px){ .menu-grid{grid-template-columns:repeat(2,1fr);} }
+    @media(max-width:600px){ .menu-grid{grid-template-columns:1fr;} }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-brand">Lore<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="gallery.html">Galeri</a></li>
+    <li><a href="about.html">Tentang</a></li>
+    <li><a href="reservation.html">Reservasi</a></li>
+    <li><a href="data-reservasi.html">Data</a></li>
+  </ul>
+  <button class="nav-toggle"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="page-hero">
+  <div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Menu</div>
+    <h1>Menu <em style="font-style:italic;color:var(--warm)">Kami</em></h1>
+    <p>Setiap minuman diseduh segar, setiap makanan dipanggang harian.</p>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <div class="reveal">
+      <div class="menu-tabs">
+        <button class="menu-tab active" data-cat="all">Semua</button>
+        <button class="menu-tab" data-cat="kopi">☕ Kopi</button>
+        <button class="menu-tab" data-cat="nonkopi">🍵 Non-Kopi</button>
+        <button class="menu-tab" data-cat="cold">🧊 Cold Drinks</button>
+        <button class="menu-tab" data-cat="food">🍽️ Makanan</button>
+        <button class="menu-tab" data-cat="snack">🥐 Snack</button>
+      </div>
+    </div>
+
+    <div class="menu-grid">
+
+      <!-- KOPI -->
+      <div class="menu-card reveal" data-cat="kopi">
+        <div class="menu-card-img">☕</div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Kopi</span>
+          <h3>Lore Signature Blend</h3>
+          <p>Flores Bajawa &amp; Toraja Sapan — notes dark chocolate, karamel, dan sedikit buah tropis.</p>
+          <p class="menu-price">Rp 28.000</p>
+        </div>
+      </div>
+
+      <div class="menu-card reveal" data-cat="kopi">
+        <div class="menu-card-img">🌱</div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Kopi</span>
+          <h3>Pour Over Single Origin</h3>
+          <p>Pilihan biji berubah tiap minggu — ditawarkan dari berbagai daerah Indonesia.</p>
+          <p class="menu-price">Rp 38.000</p>
+        </div>
+      </div>
+
+      <div class="menu-card reveal" data-cat="kopi">
+        <div class="menu-card-img">🥛</div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Kopi</span>
+          <h3>Flat White</h3>
+          <p>Ristretto shot ganda dengan susu full cream bertekstur creamy dan halus.</p>
+          <p class="menu-price">Rp 30.000</p>
+        </div>
+      </div>
+
+      <div class="menu-card reveal" data-cat="kopi">
+        <div class="menu-card-img">☕</div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Kopi</span>
+          <h3>Lore Latte</h3>
+          <p>Espresso dengan susu oat atau full cream — bisa diminta iced atau hot.</p>
+          <p class="menu-price">Rp 29.000</p>
+        </div>
+      </div>
+
+      <!-- NON KOPI -->
+      <div class="menu-card reveal" data-cat="nonkopi">
+        <div class="menu-card-img">🍵</div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Non-Kopi</span>
+          <h3>Matcha Outdoor</h3>
+          <p>Ceremonial matcha grade Uji dengan susu oat segar, foam ringan di atasnya.</p>
+          <p class="menu-price">Rp 32.000</p>
+        </div>
+      </div>
+
+      <div class="menu-card reveal" data-cat="nonkopi">
+        <div class="menu-card-img">🫖</div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Non-Kopi</span>
+          <h3>Hojicha Latte</h3>
+          <p>Teh panggang Jepang dengan susu hangat — smoky, earthy, dan menenangkan.</p>
+          <p class="menu-price">Rp 30.000</p>
+        </div>
+      </div>
+
+      <div class="menu-card reveal" data-cat="nonkopi">
+        <div class="menu-card-img">🍫</div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Non-Kopi</span>
+          <h3>Dark Cacao</h3>
+          <p>70% dark cacao lokal dengan susu pilihan — kaya rasa dan tidak terlalu manis.</p>
+          <p class="menu-price">Rp 28.000</p>
+        </div>
+      </div>
+
+      <!-- COLD -->
+      <div class="menu-card reveal" data-cat="cold">
+        <div class="menu-card-img">🧊</div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Cold Drinks</span>
+          <h3>Cold Brew Tonic</h3>
+          <p>Cold brew 18 jam dipadukan tonic water &amp; lemon zest — segar dan bersoda.</p>
+          <p class="menu-price">Rp 35.000</p>
+        </div>
+      </div>
+
+      <div class="menu-card reveal" data-cat="cold">
+        <div class="menu-card-img">🍋</div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Cold Drinks</span>
+          <h3>Yuzu Sparkling</h3>
+          <p>Yuzu squeeze dengan sparkling water dan sedikit madu — teman sempurna outdoor.</p>
+          <p class="menu-price">Rp 28.000</p>
+        </div>
+      </div>
+
+      <div class="menu-card reveal" data-cat="cold">
+        <div class="menu-card-img">🥤</div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Cold Drinks</span>
+          <h3>Brown Sugar Iced Latte</h3>
+          <p>Espresso, susu segar, dan brown sugar syrup buatan sendiri di atas es batu besar.</p>
+          <p class="menu-price">Rp 32.000</p>
+        </div>
+      </div>
+
+      <!-- FOOD -->
+      <div class="menu-card reveal" data-cat="food">
+        <div class="menu-card-img">🍳</div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Makanan</span>
+          <h3>Egg Toast Lore</h3>
+          <p>Telur scramble lembut di atas sourdough panggang dengan herb butter dan microgreens.</p>
+          <p class="menu-price">Rp 35.000</p>
+        </div>
+      </div>
+
+      <div class="menu-card reveal" data-cat="food">
+        <div class="menu-card-img">🥗</div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Makanan</span>
+          <h3>Avocado Toast</h3>
+          <p>Alpukat segar, lemon squeeze, chili flakes, dan biji wijen di atas roti gandum.</p>
+          <p class="menu-price">Rp 38.000</p>
+        </div>
+      </div>
+
+      <!-- SNACK -->
+      <div class="menu-card reveal" data-cat="snack">
+        <div class="menu-card-img">🥐</div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Snack</span>
+          <h3>Butter Croissant</h3>
+          <p>Dipanggang tiap pagi — renyah di luar, berlapis-lapis di dalam. Bisa pesan almond.</p>
+          <p class="menu-price">Rp 22.000</p>
+        </div>
+      </div>
+
+      <div class="menu-card reveal" data-cat="snack">
+        <div class="menu-card-img">🍰</div>
+        <div class="menu-card-body">
+          <span class="menu-tag">Snack</span>
+          <h3>Basque Burnt Cheesecake</h3>
+          <p>Creamy di tengah, karamelisasi sempurna di luar — resep eksklusif Lore.</p>
+          <p class="menu-price">Rp 30.000</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Lore<span>.</span></p>
+        <p class="footer-desc">Semi-outdoor coffee space di Trenggalek — kopi pilihan, angin sejuk, suasana alami.</p>
+      </div>
+      <div class="footer-col"><h4>Navigasi</h4><ul>
+        <li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Galeri</a></li><li><a href="about.html">Tentang</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Layanan</h4><ul>
+        <li><a href="reservation.html">Reservasi</a></li>
+        <li><a href="#">Coffee Class</a></li><li><a href="#">Bean Order</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Kontak</h4><ul>
+        <li><a href="#">📍 Trenggalek, Jawa Timur</a></li>
+        <li><a href="#">📞 +62 812 3456 789</a></li>
+        <li><a href="#">🕐 08.00 – 22.00</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Lore Coffee Space.</p>
+      <div class="social-links"><a>📸</a><a>🎵</a><a>💬</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="images.js"></script>
+</body>
+</html>
